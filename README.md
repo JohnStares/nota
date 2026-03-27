@@ -38,7 +38,6 @@ This is a tutorial project designed for beginner students stepping into backend 
 - **Python 3** + **Flask**
 - **Flask-SQLAlchemy** — database ORM
 - **Flask-Login** — session management
-- **Flask-WTF** — CSRF protection
 - **Jinja2** — HTML templating
 - **HTML & CSS** — frontend (no JavaScript frameworks)
 
@@ -48,7 +47,7 @@ This is a tutorial project designed for beginner students stepping into backend 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/nota.git
+git clone https://github.com/JohnStares/nota.git
 cd nota
 
 # 2. Create and activate a virtual environment
@@ -59,7 +58,7 @@ source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 
 # 4. Run the app
-flask run
+flask run or python main.py
 ```
 
 Then open your browser and visit `http://127.0.0.1:5000`
